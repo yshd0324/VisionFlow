@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://ai-game-world.com">Website (ai-game-world.com)</a> •
-  <a href="https://github.com/yshd0324/VisionFlow/releases/latest">Download Latest Release (v2.0.0)</a> •
+  <a href="https://github.com/yshd0324/VisionFlow/releases/latest">Download Latest Release (v2.1.0)</a> •
   <a href="#中文简介">中文简介</a>
 </p>
 
@@ -16,6 +16,7 @@
 
 **VisionFlow** is a general-purpose Windows desktop automation studio powered by pure screen-pixel computer vision — no memory reading, no code injection, and no Python installation required.
 
+- **Bilingual UI (`English` ↔ `简体中文`)**: Auto-detects Windows display language on first launch, with instant 1-click **`EN / 中文`** switching across login, Visual Calibrator, and Rule Studio.
 - **4 Universal Visual Primitives**: Calibrate **Progress Bars (`bar[*]`)**, **Button Slots**, **Watch Zones**, and **Icon Templates (`icon[*]`)** on any Windowed / Borderless Windowed Windows application.
 - **Visual Priority Rule Engine**: Drag-to-order rules with nested `AND / OR / NOT`, duration debounce (`for`), state flags, locks, Mode A/B toggle (`F9`), manual-key yield protection, and a global high-priority emergency channel.
 - **Record → AI Prompt → Auto-Validated Rules**: Record real interactions, export a structured prompt to ChatGPT / Claude / DeepSeek / Kimi, and import validated rule JSON in one click.
@@ -24,24 +25,24 @@
 
 ## Download & Installation (Windows 10 / 11 64-bit)
 
-1. Go to [**Releases → Latest (`v2.0.0`)**](https://github.com/yshd0324/VisionFlow/releases/latest) and download **`VisionFlow_v2.0.zip`**.
+1. Go to [**Releases → Latest (`v2.1.0`)**](https://github.com/yshd0324/VisionFlow/releases/latest) and download **`VisionFlow_v2.1.zip`**.
 2. Extract the archive to a regular folder (e.g. `D:\VisionFlow`). Do **not** launch directly from inside the ZIP.
-3. Double-click **`启动工具.bat`** to start VisionFlow.
+3. Double-click **`Start_VisionFlow.bat`** (or `启动工具.bat`) to start VisionFlow.
    - *Windows SmartScreen note*: VisionFlow is natively compiled and currently unsigned with a commercial EV certificate. If Windows Defender SmartScreen prompts on first launch, click **More info → Run anyway** and whitelist the extracted folder.
 4. Register a free username inside the app (leave the license key blank on a new PC to activate the automatic 1-day free trial).
 5. Manage renewals or activate plans anytime at **[ai-game-world.com](https://ai-game-world.com/#pricing)**.
 
-### Integrity Verification (v2.0.0)
+### Integrity Verification (v2.1.0)
 
 ```text
-File:   VisionFlow_v2.0.zip
-SHA256: 117b47bf7412b566fdc5b849c0c6d96289388595f762ca337329ebafffaf2d62
+File:   VisionFlow_v2.1.zip
+SHA256: 0801e7ca3fd61e4b35483b5679403ccc3669825531e799d29645f1e4fd8d107f
 ```
 
 Verify in Windows PowerShell:
 
 ```powershell
-Get-FileHash .\VisionFlow_v2.0.zip -Algorithm SHA256
+Get-FileHash .\VisionFlow_v2.1.zip -Algorithm SHA256
 ```
 
 ---
@@ -58,7 +59,7 @@ Get-FileHash .\VisionFlow_v2.0.zip -Algorithm SHA256
 - **新设备自动 1 天免费体验**：下载软件后留空卡密直接注册用户名，系统自动为首次使用的电脑开通 1 天完整免费体验（每台电脑限 1 次）。
 
 ### 快速开始
-1. 前往本仓库右侧 [**Releases**](https://github.com/yshd0324/VisionFlow/releases/latest) 免费下载 **`VisionFlow_v2.0.zip`**。
+1. 前往本仓库右侧 [**Releases**](https://github.com/yshd0324/VisionFlow/releases/latest) 免费下载 **`VisionFlow_v2.1.zip`**。
 2. 解压至任意非系统盘目录（如 `D:\VisionFlow`），双击 **`启动工具.bat`** 启动。
    - *安全软件提示*：首次运行如遇 Windows SmartScreen 拦截，点击 **「更多信息 → 仍要运行」** 并加入白名单即可。
 3. 详细操作教程请阅读解压目录下的 **`VisionFlow使用说明.md`**。
