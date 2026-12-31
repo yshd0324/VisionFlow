@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://ai-game-world.com">Website (ai-game-world.com)</a> •
   <a href="https://ai-game-world.com/demo/">Interactive Practice Bench</a> •
+  <a href="https://afdian.com/a/VisionFlow">Afdian (爱发电官方主页)</a> •
   <a href="https://github.com/yshd0324/VisionFlow/releases/latest">Download Latest Release (v2.2.2)</a> •
   <a href="#中文简介">中文简介</a>
 </p>
@@ -66,7 +67,7 @@ Get-FileHash .\VisionFlow_v2.2.2.zip -Algorithm SHA256
    - *安全软件提示*：首次运行如遇 Windows SmartScreen 拦截，点击 **「更多信息 → 仍要运行」** 并加入白名单即可。
 3. **3 分钟快速练手**：打开官方 [**在线互动练手测试页**](https://ai-game-world.com/demo/)（内置进度条、冷却按钮、闪烁图标与一键冻结框选模式），零门槛体验校准、写规则与 AI 录制复盘全流程！
 4. 详细操作教程请阅读解压目录下的 **`VisionFlow使用说明.md`**。
-5. 续费与正式授权开通请访问官网：**[https://ai-game-world.com](https://ai-game-world.com)**。
+5. 续费与正式授权开通请访问官网：**[https://ai-game-world.com](https://ai-game-world.com)**，或访问我们的爱发电官方创作者主页：**[https://afdian.com/a/VisionFlow](https://afdian.com/a/VisionFlow)**。
 
 ---
 
