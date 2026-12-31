@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://ai-game-world.com">Website (ai-game-world.com)</a> •
+  <a href="https://ai-game-world.com/demo/">Interactive Practice Bench</a> •
   <a href="https://github.com/yshd0324/VisionFlow/releases/latest">Download Latest Release (v2.2.2)</a> •
   <a href="#中文简介">中文简介</a>
 </p>
@@ -30,7 +31,8 @@
 3. Double-click **`Start_VisionFlow.bat`** (or `启动工具.bat`) to start VisionFlow.
    - *Windows SmartScreen note*: VisionFlow is natively compiled and currently unsigned with a commercial EV certificate. If Windows Defender SmartScreen prompts on first launch, click **More info → Run anyway** and whitelist the extracted folder.
 4. Register a free username inside the app (leave the license key blank on a new PC to activate the automatic 1-day free trial).
-5. Manage renewals or activate plans anytime at **[ai-game-world.com](https://ai-game-world.com/#pricing)**.
+5. **Practice in 3 Minutes**: Open our browser-based [**Interactive Practice Bench**](https://ai-game-world.com/demo/) (live progress bars, cooldown buttons, alert icons & Freeze mode) to try calibration, rule building, and AI recording right away!
+6. Manage renewals or activate plans anytime at **[ai-game-world.com](https://ai-game-world.com/#pricing)**.
 
 ### Integrity Verification (v2.2.2)
 
@@ -62,8 +64,9 @@ Get-FileHash .\VisionFlow_v2.2.2.zip -Algorithm SHA256
 1. 前往本仓库右侧 [**Releases**](https://github.com/yshd0324/VisionFlow/releases/latest) 免费下载 **`VisionFlow_v2.2.2.zip`**。
 2. 解压至任意非系统盘目录（如 `D:\VisionFlow`），双击 **`启动工具.bat`** 启动。
    - *安全软件提示*：首次运行如遇 Windows SmartScreen 拦截，点击 **「更多信息 → 仍要运行」** 并加入白名单即可。
-3. 详细操作教程请阅读解压目录下的 **`VisionFlow使用说明.md`**。
-4. 续费与正式授权开通请访问官网：**[https://ai-game-world.com](https://ai-game-world.com)**。
+3. **3 分钟快速练手**：打开官方 [**在线互动练手测试页**](https://ai-game-world.com/demo/)（内置进度条、冷却按钮、闪烁图标与一键冻结框选模式），零门槛体验校准、写规则与 AI 录制复盘全流程！
+4. 详细操作教程请阅读解压目录下的 **`VisionFlow使用说明.md`**。
+5. 续费与正式授权开通请访问官网：**[https://ai-game-world.com](https://ai-game-world.com)**。
 
 ---
 
